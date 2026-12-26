@@ -1,0 +1,23 @@
+{
+    "S001": {
+        "name": "John Doe",
+        "age": 20,
+        "course": "Python",
+        "marks": 85.5,
+        "email": "john.doe@example.com"
+    },
+    "S002": {
+        "name": "Alice Smith",
+        "age": 22,
+        "course": "Machine Learning",
+        "marks": 92,
+        "email": "alice@example.com"
+    },
+    "S003": {
+        "name": "Robert Brown",
+        "age": 19,
+        "course": "FastAPI",
+        "marks": 75,
+        "email": "robert@example.com"
+    }
+}
