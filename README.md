@@ -33,7 +33,11 @@ FastAPI-Learning/
 │   ├── 01_basemodel.py
 │   ├── 02_field_rules.py
 │   ├── 03_email_validation.py
-│   └── 04_field_validator.py
+│   ├── 04_field_validator.py
+│   ├── 05_computed_field.py
+│   ├── 06_model_dump.py
+│   ├── 07_validate_json.py
+│   └── student.json
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -51,6 +55,8 @@ python -m pip install --upgrade pip
 pip install -r requirements.txt
 ```
 
+The requirements include `pydantic[email]` for `EmailStr` validation.
+
 ## Run the API
 
 From the repository root:
@@ -65,7 +71,7 @@ Open the interactive API documentation:
 
 ## Pydantic fundamentals
 
-The `06_Pydantic_Fundamentals/` folder contains beginner-friendly examples that build on one another.
+The `06_Pydantic_Fundamentals/` folder contains seven beginner-friendly examples that build on one another.
 
 | File | Topic |
 |---|---|
@@ -73,14 +79,16 @@ The `06_Pydantic_Fundamentals/` folder contains beginner-friendly examples that 
 | `02_field_rules.py` | Field constraints and default values |
 | `03_email_validation.py` | Validating email addresses with `EmailStr` |
 | `04_field_validator.py` | Custom validation with `@field_validator` |
-| `05_computed_field.py` | Derived fields with `@computed_field` |
-| `06_model_dump.py` | Converting models to dictionaries |
-| `07_validate_json.py` | Validating records loaded from JSON |
+| `05_computed_field.py` | Calculating a grade with `@computed_field` |
+| `06_model_dump.py` | Serializing a model into a Python dictionary |
+| `07_validate_json.py` | Loading JSON records and validating them with Pydantic |
+| `student.json` | Sample student records used by the JSON validation example |
 
 Run an individual example from the repository root, for example:
 
 ```powershell
 python 06_Pydantic_Fundamentals/01_basemodel.py
+python 06_Pydantic_Fundamentals/07_validate_json.py
 ```
 
 ## Student API endpoints
@@ -106,11 +114,11 @@ Supported sort orders: `asc`, `desc`.
 | Routers and modular project structure | Practicing |
 | Path and query parameters | Practicing |
 | Filtering and sorting | Practicing |
-| Pydantic BaseModel and Field rules | Added |
-| Email validation and custom field validators | Added |
-| Computed fields and model serialization | Next |
-| Validating JSON data with Pydantic | Planned |
-| POST, PUT, PATCH, DELETE | Planned |
+| Pydantic BaseModel and Field rules | Completed |
+| Email validation and custom field validators | Completed |
+| Computed fields and model serialization | Completed |
+| Validating JSON data with Pydantic | Completed |
+| POST, PUT, PATCH, DELETE | Next |
 | CRUD and database integration | Planned |
 | Error handling, testing, and authentication | Planned |
 | Deployment | Planned |
@@ -120,6 +128,8 @@ Supported sort orders: `asc`, `desc`.
 
 - [FastAPI tutorial](https://fastapi.tiangolo.com/tutorial/)
 - [Pydantic documentation](https://docs.pydantic.dev/)
+- [Pydantic computed fields](https://docs.pydantic.dev/latest/concepts/fields/#the-computed_field-decorator)
+- [Pydantic models and validation](https://docs.pydantic.dev/latest/concepts/models/)
 - [HTTP status codes](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status)
 
 ## Notes
