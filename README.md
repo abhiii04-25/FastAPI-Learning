@@ -135,3 +135,38 @@ Supported sort orders: `asc`, `desc`.
 ## Notes
 
 This is a learning repository. Examples are added progressively as each topic is learned and practiced. Try changing the inputs, triggering validation errors, and understanding why each result occurs instead of only copying the code.
+
+ 
+## Streamlit Student Registry Dashboard
+
+The repository also includes a Streamlit dashboard in `registry.py`. It is designed as a front desk for the Student API and includes:
+
+- Student roster with search, course filtering, sorting, and pagination
+- Student profile details with grade and class rank
+- Create, update, and delete forms
+- Class summary cards and grade insights
+- API request activity log
+
+### Run the dashboard
+
+Start the FastAPI backend in one terminal:
+
+```powershell
+uvicorn app.main:app --reload
+```
+
+Install the dependencies (if you have not already):
+
+```powershell
+pip install -r requirements.txt
+```
+
+Start Streamlit in a second terminal:
+
+```powershell
+python -m streamlit run registry.py
+```
+
+The dashboard defaults to `http://127.0.0.1:8000` for the API base URL.
+
+> **Integration status:** The dashboard was added as a separate frontend example. Its current request paths and expected response fields still need to be aligned with the Student API routes before all dashboard operations will work. In particular, the current API exposes student IDs as `student_id` and its CRUD routes differ from the paths used by the dashboard. Treat this as an integration task to complete next.
