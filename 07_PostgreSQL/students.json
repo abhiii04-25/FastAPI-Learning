@@ -1,0 +1,55 @@
+{
+  "S001": {
+    "name": "Sam Lee",
+    "age": 23,
+    "course": "FastAPI",
+    "marks": 99.0,
+    "email": "s001@example.com"
+  },
+  "S002": {
+    "name": "Asha Roy",
+    "age": 21,
+    "email": "s002@example.com",
+    "course": "Data Science",
+    "marks": 85
+  },
+  "S003": {
+    "name": "Kim Li",
+    "age": 19,
+    "email": "s003@example.com",
+    "course": "Python",
+    "marks": 67
+  },
+  "S004": {
+    "name": "Alex Ray",
+    "age": 22,
+    "email": "s004@example.com",
+    "course": "Web Development",
+    "marks": 78
+  },
+  "S005": {
+    "name": "Maya Shah",
+    "age": 20,
+    "email": "s005@example.com",
+    "course": "Data Science",
+    "marks": 54
+  },
+  "S006": {
+    "id": "S006",
+    "name": "Ravi Das",
+    "age": 22,
+    "course": "Python",
+    "marks": 95.0,
+    "email": "s006@example.com",
+    "grade": "+A"
+  },
+  "S007": {
+    "id": "S007",
+    "name": "Tara Sen",
+    "age": 22,
+    "course": "Agentic AI",
+    "marks": 99.0,
+    "email": "s007@example.com",
+    "grade": "+A"
+  }
+}

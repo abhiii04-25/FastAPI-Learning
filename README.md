@@ -2,6 +2,8 @@
 
 A hands-on repository for learning **FastAPI** through small examples and a Student Management API. The project is built step by step, with concepts, exercises, and practical examples added as they are learned.
 
+See the [PostgreSQL Student API](07_PostgreSQL/) for CRUD operations, pagination and database setup.
+
 ## Current project: Student API
 
 The API demonstrates:
